@@ -1,0 +1,20 @@
+Þarf 10 breytingar:
+
+1. Breyta backgrun í strönd.
+
+2. Breyta hljóði.
+
+3. Bæta við mat til að ná.
+	4. Eftir að maður nær 10 fer maður í "overdrive" mode sem mun hafa annað UI.
+
+5. Uppfæra click to start skjáinn til að hafa "space" takkan í staðinn.
+
+6. Setja Freyju inn sem fugl.
+
+7. Breyta pípunum í skeljar og fiska.
+
+8. Gera það þannig að leikmaður geti skráð nafn í byrjun leiks sem endurspeglast síðan í "highscore" textanum.
+
+9. Breyta hraða og þyngdarafli.
+
+10. Breyta grassi í sand.
